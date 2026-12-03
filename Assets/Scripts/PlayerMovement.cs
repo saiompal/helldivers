@@ -7,6 +7,37 @@ using UnityEngine.InputSystem;
 [RequireComponent(typeof(Rigidbody2D))]
 public class PlayerMovement : MonoBehaviour
 {
+    [Header("Character Art")]
+    [SerializeField] private SpriteRenderer playerArt;
+    [SerializeField] private Sprite idleSprite;
+    [SerializeField] private Sprite[] walkFrames = new Sprite[4];
+    [SerializeField, Min(1f)] private float walkFramesPerSecond = 8f;
+    private float walkPhase;
+
+    protected virtual void LateUpdate()
+    {
+        if (playerArt == null)
+            return;
+
+        bool steering = Active && body.simulated && Mathf.Abs(steer) > 0.01f;
+        if (steering)
+            playerArt.flipX = steer < 0f;
+
+        if (steering && IsGrounded && walkFrames != null && walkFrames.Length > 0)
+        {
+            Sprite frame = walkFrames[(int)walkPhase % walkFrames.Length];
+            if (frame != null)
+                playerArt.sprite = frame;
+            walkPhase = Mathf.Repeat(walkPhase + Time.deltaTime * walkFramesPerSecond, walkFrames.Length);
+        }
+        else
+        {
+            walkPhase = 0f;
+            if (idleSprite != null)
+                playerArt.sprite = idleSprite;
+        }
+    }
+
     [Header("Running")]
     [Tooltip("Maximum horizontal world speed.")]
     [SerializeField, Min(0f)] private float moveSpeed = 7.5f;

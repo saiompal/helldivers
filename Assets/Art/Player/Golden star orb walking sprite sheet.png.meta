@@ -1,0 +1,530 @@
+fileFormatVersion: 2
+guid: 759729a92b4912340bb85df541f4fa4b
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3770214529093192466
+    second: Golden star orb walking sprite sheet_0
+  - first:
+      213: 4565561909060826586
+    second: Golden star orb walking sprite sheet_1
+  - first:
+      213: -1198025862809249894
+    second: Golden star orb walking sprite sheet_2
+  - first:
+      213: 5887489948875939590
+    second: Golden star orb walking sprite sheet_3
+  - first:
+      213: 265161160237578670
+    second: Golden star orb walking sprite sheet_4
+  - first:
+      213: -3056204142938569478
+    second: Golden star orb walking sprite sheet_5
+  - first:
+      213: -6991999433272670214
+    second: Golden star orb walking sprite sheet_6
+  - first:
+      213: -3083865523829806941
+    second: Golden star orb walking sprite sheet_7
+  - first:
+      213: -4161888557178869302
+    second: Golden star orb walking sprite sheet_8
+  - first:
+      213: -7932585570421983487
+    second: Golden star orb walking sprite sheet_9
+  - first:
+      213: -7133268432953671602
+    second: Golden star orb walking sprite sheet_10
+  - first:
+      213: 8994277601817962883
+    second: Golden star orb walking sprite sheet_11
+  - first:
+      213: -1380726706184320583
+    second: Golden star orb walking sprite sheet_12
+  - first:
+      213: 975086717513961954
+    second: Golden star orb walking sprite sheet_13
+  - first:
+      213: 1312618238848901308
+    second: Golden star orb walking sprite sheet_14
+  - first:
+      213: 2423113218046771419
+    second: Golden star orb walking sprite sheet_15
+  - first:
+      213: -4416869534147686617
+    second: Golden star orb walking sprite sheet_16
+  - first:
+      213: -1630124578638183343
+    second: Golden star orb walking sprite sheet_17
+  - first:
+      213: 3135247971903561227
+    second: Golden star orb walking sprite sheet_18
+  - first:
+      213: 3339993568784007152
+    second: Golden star orb walking sprite sheet_19
+  - first:
+      213: 5871299037654620152
+    second: Golden star orb walking sprite sheet_20
+  - first:
+      213: -8099476664775993940
+    second: Golden star orb walking sprite sheet_21
+  - first:
+      213: 4704837809637393971
+    second: Golden star orb walking sprite sheet_22
+  - first:
+      213: -4952758523046782230
+    second: Golden star orb walking sprite sheet_23
+  - first:
+      213: -7174743036831991725
+    second: Golden star orb walking sprite sheet_24
+  - first:
+      213: 7773572942984835166
+    second: Golden star orb walking sprite sheet_25
+  - first:
+      213: -3377383284189242317
+    second: Golden star orb walking sprite sheet_26
+  - first:
+      213: 6315251749116180220
+    second: Golden star orb walking sprite sheet_27
+  - first:
+      213: 6124656610012447362
+    second: Golden star orb walking sprite sheet_28
+  - first:
+      213: 7441041153504718107
+    second: Golden star orb walking sprite sheet_29
+  - first:
+      213: -6617888699727057815
+    second: Golden star orb walking sprite sheet_30
+  - first:
+      213: 7357546989352879780
+    second: Golden star orb walking sprite sheet_31
+  - first:
+      213: -2648716044790656759
+    second: Golden star orb walking sprite sheet_32
+  - first:
+      213: -5117377351981908016
+    second: Golden star orb walking sprite sheet_33
+  - first:
+      213: -6713415444354425344
+    second: Golden star orb walking sprite sheet_34
+  - first:
+      213: 5517866957271778390
+    second: Golden star orb walking sprite sheet_35
+  - first:
+      213: -169248923251025766
+    second: Golden star orb walking sprite sheet_36
+  - first:
+      213: -4304373232417336205
+    second: Golden star orb walking sprite sheet_37
+  - first:
+      213: -4716640211146700954
+    second: Golden star orb walking sprite sheet_38
+  - first:
+      213: 3839405663665068192
+    second: Golden star orb walking sprite sheet_39
+  - first:
+      213: 4612969739005424819
+    second: Golden star orb walking sprite sheet_40
+  - first:
+      213: -6245505291640348914
+    second: Golden star orb walking sprite sheet_41
+  - first:
+      213: 4006636255213241272
+    second: Golden star orb walking sprite sheet_42
+  - first:
+      213: -9039901926630593283
+    second: Golden star orb walking sprite sheet_43
+  - first:
+      213: -1126138370671008554
+    second: Golden star orb walking sprite sheet_44
+  - first:
+      213: 9162367337283444506
+    second: Golden star orb walking sprite sheet_45
+  - first:
+      213: 520468485693243620
+    second: Golden star orb walking sprite sheet_46
+  - first:
+      213: 3823516816471775935
+    second: Golden star orb walking sprite sheet_47
+  - first:
+      213: -8418031866973504596
+    second: Golden star orb walking sprite sheet_48
+  - first:
+      213: 7473367056233513564
+    second: Golden star orb walking sprite sheet_49
+  - first:
+      213: 6175757212373226533
+    second: Golden star orb walking sprite sheet_50
+  - first:
+      213: -71196414264932140
+    second: Golden star orb walking sprite sheet_51
+  - first:
+      213: -5871565247566611457
+    second: Golden star orb walking sprite sheet_52
+  - first:
+      213: 347426562761952457
+    second: Golden star orb walking sprite sheet_53
+  - first:
+      213: 5141597568204987902
+    second: Golden star orb walking sprite sheet_54
+  - first:
+      213: 5448984582734195729
+    second: Golden star orb walking sprite sheet_55
+  - first:
+      213: -2493474919305113030
+    second: Golden star orb walking sprite sheet_56
+  - first:
+      213: 594147356809912705
+    second: Golden star orb walking sprite sheet_57
+  - first:
+      213: 3854273746488498734
+    second: Golden star orb walking sprite sheet_58
+  - first:
+      213: 7783712851346951739
+    second: Golden star orb walking sprite sheet_59
+  - first:
+      213: -4281327254320468142
+    second: Golden star orb walking sprite sheet_60
+  - first:
+      213: -1005144432905666670
+    second: Golden star orb walking sprite sheet_61
+  - first:
+      213: 111778561912065117
+    second: Golden star orb walking sprite sheet_62
+  - first:
+      213: 2615198440017566831
+    second: Golden star orb walking sprite sheet_63
+  - first:
+      213: 7541913381044067749
+    second: Golden star orb walking sprite sheet_64
+  - first:
+      213: -7379224417578882497
+    second: Golden star orb walking sprite sheet_65
+  - first:
+      213: -1498170847436168175
+    second: Golden star orb walking sprite sheet_66
+  - first:
+      213: -6564528691882544187
+    second: Golden star orb walking sprite sheet_67
+  - first:
+      213: -3228617484496284672
+    second: Golden star orb walking sprite sheet_68
+  - first:
+      213: -6500592319217139965
+    second: Golden star orb walking sprite sheet_69
+  - first:
+      213: 6316917340273912048
+    second: Golden star orb walking sprite sheet_70
+  - first:
+      213: 1549528689559048737
+    second: Golden star orb walking sprite sheet_71
+  - first:
+      213: -3103881273225701623
+    second: Golden star orb walking sprite sheet_72
+  - first:
+      213: 4128475474310274276
+    second: Golden star orb walking sprite sheet_73
+  - first:
+      213: 4987094574314974697
+    second: Golden star orb walking sprite sheet_74
+  - first:
+      213: -937188479581785453
+    second: Golden star orb walking sprite sheet_75
+  - first:
+      213: 6080520775949151744
+    second: Golden star orb walking sprite sheet_76
+  - first:
+      213: -4210024587498121355
+    second: Golden star orb walking sprite sheet_77
+  - first:
+      213: -7745384244181605703
+    second: Golden star orb walking sprite sheet_78
+  - first:
+      213: -476863146533591762
+    second: Golden star orb walking sprite sheet_79
+  - first:
+      213: -1914718564932288254
+    second: Golden star orb walking sprite sheet_80
+  - first:
+      213: 2988610136634172723
+    second: Golden star orb walking sprite sheet_81
+  - first:
+      213: -7647123219159716010
+    second: Golden star orb walking sprite sheet_82
+  - first:
+      213: 6998410717890679586
+    second: Golden star orb walking sprite sheet_83
+  - first:
+      213: -1042840094689530732
+    second: Golden star orb walking sprite sheet_84
+  - first:
+      213: -4909580189594280846
+    second: Golden star orb walking sprite sheet_85
+  - first:
+      213: -8649386806429376747
+    second: Golden star orb walking sprite sheet_86
+  - first:
+      213: -5366869512464879089
+    second: Golden star orb walking sprite sheet_87
+  - first:
+      213: -8141899530279557251
+    second: Golden star orb walking sprite sheet_88
+  - first:
+      213: -4627256530473411198
+    second: Golden star orb walking sprite sheet_89
+  - first:
+      213: 5525659516929667803
+    second: Golden star orb walking sprite sheet_90
+  - first:
+      213: 5497261998341263668
+    second: Golden star orb walking sprite sheet_91
+  - first:
+      213: 8980506956028655983
+    second: Golden star orb walking sprite sheet_92
+  - first:
+      213: -8043504713812095229
+    second: Golden star orb walking sprite sheet_93
+  - first:
+      213: 6736862677998596994
+    second: Golden star orb walking sprite sheet_94
+  - first:
+      213: -8685369580295084237
+    second: Golden star orb walking sprite sheet_95
+  - first:
+      213: 2534994355580605459
+    second: Golden star orb walking sprite sheet_96
+  - first:
+      213: 3853066145911354748
+    second: Golden star orb walking sprite sheet_97
+  - first:
+      213: 3581436616875774794
+    second: Golden star orb walking sprite sheet_98
+  - first:
+      213: -4790479271817225490
+    second: Golden star orb walking sprite sheet_99
+  - first:
+      213: 8440761420576692733
+    second: Golden star orb walking sprite sheet_100
+  - first:
+      213: -2437504612341051037
+    second: Golden star orb walking sprite sheet_101
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 50
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Golden star orb walking sprite sheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 627
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee4326a7cd18dabc0800000000000000
+      internalID: -3770214529093192466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden star orb walking sprite sheet_1
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 627
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad5ff9ded522c5f30800000000000000
+      internalID: 4565561909060826586
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden star orb walking sprite sheet_2
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97168f33d1cf5fe0800000000000000
+      internalID: -1198025862809249894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Golden star orb walking sprite sheet_3
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 0
+        width: 627
+        height: 627
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 60fde6d4ae094b150800000000000000
+      internalID: 5887489948875939590
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0e9f3841f5cb8604492b2a95722df005
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":2.0,"y":2.0},"gridSpriteSize":{"x":627.0,"y":627.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Golden star orb walking sprite sheet_0: -3770214529093192466
+      Golden star orb walking sprite sheet_1: 4565561909060826586
+      Golden star orb walking sprite sheet_2: -1198025862809249894
+      Golden star orb walking sprite sheet_3: 5887489948875939590
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
