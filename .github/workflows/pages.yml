@@ -28,14 +28,10 @@ jobs:
       - name: Assemble site (one folder per tag, from each tag's docs/ build)
         run: |
           mkdir site
-          for v in alpha beta beta-build gold-progress; do
+          for v in alpha beta beta-build betawmob gold-progress gold-art; do
             mkdir -p "site/$v"
             git archive "refs/tags/$v" docs | tar -x -C "site/$v" --strip-components=1
           done
-          # Publish the beta with mobile controls build from main
-          mkdir -p site/betawmob
-          git archive HEAD docs |
-              tar -x -C site/betawmob --strip-components=1
           cat > site/index.html <<'HTML'
           <!doctype html>
           <meta charset="utf-8"><title>Helldivers</title>
@@ -46,6 +42,7 @@ jobs:
             <li><a href="beta-build/">Beta Build</a></li>
             <li><a href="betawmob/">Beta (Mobile Controls)</a></li>
             <li><a href="gold-progress/">Gold Progress</a></li>
+            <li><a href="gold-art/">Gold Art</a></li>
           </ul>
           HTML
           touch site/.nojekyll
