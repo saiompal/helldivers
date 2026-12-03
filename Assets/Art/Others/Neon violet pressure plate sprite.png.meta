@@ -1,0 +1,858 @@
+fileFormatVersion: 2
+guid: 9843ed3017f48e24da90fe21dc17ccc6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 3444075433071594206
+    second: Neon violet pressure plate sprite_0
+  - first:
+      213: 2940149760520550699
+    second: Neon violet pressure plate sprite_1
+  - first:
+      213: 3217130916930761390
+    second: Neon violet pressure plate sprite_2
+  - first:
+      213: -8105022826772573938
+    second: Neon violet pressure plate sprite_3
+  - first:
+      213: 8070704356361021189
+    second: Neon violet pressure plate sprite_4
+  - first:
+      213: 1202588925292943789
+    second: Neon violet pressure plate sprite_5
+  - first:
+      213: -721768926350648118
+    second: Neon violet pressure plate sprite_6
+  - first:
+      213: -5202021253773483913
+    second: Neon violet pressure plate sprite_7
+  - first:
+      213: 2489723771299221246
+    second: Neon violet pressure plate sprite_8
+  - first:
+      213: -5015458320885489772
+    second: Neon violet pressure plate sprite_9
+  - first:
+      213: 487306989395610146
+    second: Neon violet pressure plate sprite_10
+  - first:
+      213: 1965063921290757894
+    second: Neon violet pressure plate sprite_11
+  - first:
+      213: -4443478651983884469
+    second: Neon violet pressure plate sprite_12
+  - first:
+      213: -7925737800927050236
+    second: Neon violet pressure plate sprite_13
+  - first:
+      213: 1184170976061101165
+    second: Neon violet pressure plate sprite_14
+  - first:
+      213: 1249069305124432037
+    second: Neon violet pressure plate sprite_15
+  - first:
+      213: 4857627452446561439
+    second: Neon violet pressure plate sprite_16
+  - first:
+      213: 9045235680450679218
+    second: Neon violet pressure plate sprite_17
+  - first:
+      213: 9042283802653465314
+    second: Neon violet pressure plate sprite_18
+  - first:
+      213: -5798000010799092933
+    second: Neon violet pressure plate sprite_19
+  - first:
+      213: 6158946416409232043
+    second: Neon violet pressure plate sprite_20
+  - first:
+      213: -1942484679127530855
+    second: Neon violet pressure plate sprite_21
+  - first:
+      213: -6638231187222461871
+    second: Neon violet pressure plate sprite_22
+  - first:
+      213: 2382304552528067172
+    second: Neon violet pressure plate sprite_23
+  - first:
+      213: -1609793493924396690
+    second: Neon violet pressure plate sprite_24
+  - first:
+      213: -4799135239301022047
+    second: Neon violet pressure plate sprite_25
+  - first:
+      213: -4430598380667536400
+    second: Neon violet pressure plate sprite_26
+  - first:
+      213: 5269928215675929802
+    second: Neon violet pressure plate sprite_27
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_0
+      rect:
+        serializedVersion: 2
+        x: 46
+        y: 40
+        width: 2081
+        height: 664
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: edac1efdb50dbcf20800000000000000
+      internalID: 3444075433071594206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_1
+      rect:
+        serializedVersion: 2
+        x: 158
+        y: 162
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b29f64e21a28dc820800000000000000
+      internalID: 2940149760520550699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_2
+      rect:
+        serializedVersion: 2
+        x: 264
+        y: 162
+        width: 21
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea2b59b168b85ac20800000000000000
+      internalID: 3217130916930761390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_3
+      rect:
+        serializedVersion: 2
+        x: 329
+        y: 162
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e01d9c96eac258f80800000000000000
+      internalID: -8105022826772573938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_4
+      rect:
+        serializedVersion: 2
+        x: 390
+        y: 160
+        width: 42
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 507a8180ad6e00070800000000000000
+      internalID: 8070704356361021189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_5
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 162
+        width: 20
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da997e6814470b010800000000000000
+      internalID: 1202588925292943789
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_6
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 161
+        width: 25
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acc54fe4cf2cbf5f0800000000000000
+      internalID: -721768926350648118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_7
+      rect:
+        serializedVersion: 2
+        x: 530
+        y: 160
+        width: 57
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 770acce2b35bec7b0800000000000000
+      internalID: -5202021253773483913
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_8
+      rect:
+        serializedVersion: 2
+        x: 691
+        y: 160
+        width: 54
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efec22134964d8220800000000000000
+      internalID: 2489723771299221246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_9
+      rect:
+        serializedVersion: 2
+        x: 839
+        y: 162
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 49fd7ddea33856ab0800000000000000
+      internalID: -5015458320885489772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_10
+      rect:
+        serializedVersion: 2
+        x: 884
+        y: 162
+        width: 16
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 22a8d7fff1343c600800000000000000
+      internalID: 487306989395610146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_11
+      rect:
+        serializedVersion: 2
+        x: 910
+        y: 162
+        width: 19
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 607c87d993f454b10800000000000000
+      internalID: 1965063921290757894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_12
+      rect:
+        serializedVersion: 2
+        x: 953
+        y: 162
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4f087565b79552c0800000000000000
+      internalID: -4443478651983884469
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_13
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 162
+        width: 15
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4068bd0667f120290800000000000000
+      internalID: -7925737800927050236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_14
+      rect:
+        serializedVersion: 2
+        x: 1117
+        y: 162
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64137d8a350f6010800000000000000
+      internalID: 1184170976061101165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_15
+      rect:
+        serializedVersion: 2
+        x: 1141
+        y: 160
+        width: 38
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a829c74ae5955110800000000000000
+      internalID: 1249069305124432037
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_16
+      rect:
+        serializedVersion: 2
+        x: 1179
+        y: 162
+        width: 28
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9453426e62c96340800000000000000
+      internalID: 4857627452446561439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_17
+      rect:
+        serializedVersion: 2
+        x: 1238
+        y: 162
+        width: 26
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b193fa7de1278d70800000000000000
+      internalID: 9045235680450679218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_18
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 160
+        width: 32
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ea9d6fd535ac7d70800000000000000
+      internalID: 9042283802653465314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_19
+      rect:
+        serializedVersion: 2
+        x: 1479
+        y: 162
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3beb9495bd598fa0800000000000000
+      internalID: -5798000010799092933
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_20
+      rect:
+        serializedVersion: 2
+        x: 1508
+        y: 162
+        width: 12
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2ccbc5229f87550800000000000000
+      internalID: 6158946416409232043
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_21
+      rect:
+        serializedVersion: 2
+        x: 1575
+        y: 160
+        width: 53
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99207fed978ea05e0800000000000000
+      internalID: -1942484679127530855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_22
+      rect:
+        serializedVersion: 2
+        x: 1739
+        y: 162
+        width: 29
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1528fa4f7e340e3a0800000000000000
+      internalID: -6638231187222461871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_23
+      rect:
+        serializedVersion: 2
+        x: 1812
+        y: 162
+        width: 25
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46a3b385e55af0120800000000000000
+      internalID: 2382304552528067172
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_24
+      rect:
+        serializedVersion: 2
+        x: 1870
+        y: 162
+        width: 13
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e61c6e8a85dd8a9e0800000000000000
+      internalID: -1609793493924396690
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_25
+      rect:
+        serializedVersion: 2
+        x: 1890
+        y: 162
+        width: 30
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1ae37604deb066db0800000000000000
+      internalID: -4799135239301022047
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_26
+      rect:
+        serializedVersion: 2
+        x: 1971
+        y: 160
+        width: 45
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fbf3e14f3a5382c0800000000000000
+      internalID: -4430598380667536400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon violet pressure plate sprite_27
+      rect:
+        serializedVersion: 2
+        x: 2018
+        y: 162
+        width: 34
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac40c277acb822940800000000000000
+      internalID: 5269928215675929802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neon violet pressure plate sprite_0: 3444075433071594206
+      Neon violet pressure plate sprite_1: 2940149760520550699
+      Neon violet pressure plate sprite_10: 487306989395610146
+      Neon violet pressure plate sprite_11: 1965063921290757894
+      Neon violet pressure plate sprite_12: -4443478651983884469
+      Neon violet pressure plate sprite_13: -7925737800927050236
+      Neon violet pressure plate sprite_14: 1184170976061101165
+      Neon violet pressure plate sprite_15: 1249069305124432037
+      Neon violet pressure plate sprite_16: 4857627452446561439
+      Neon violet pressure plate sprite_17: 9045235680450679218
+      Neon violet pressure plate sprite_18: 9042283802653465314
+      Neon violet pressure plate sprite_19: -5798000010799092933
+      Neon violet pressure plate sprite_2: 3217130916930761390
+      Neon violet pressure plate sprite_20: 6158946416409232043
+      Neon violet pressure plate sprite_21: -1942484679127530855
+      Neon violet pressure plate sprite_22: -6638231187222461871
+      Neon violet pressure plate sprite_23: 2382304552528067172
+      Neon violet pressure plate sprite_24: -1609793493924396690
+      Neon violet pressure plate sprite_25: -4799135239301022047
+      Neon violet pressure plate sprite_26: -4430598380667536400
+      Neon violet pressure plate sprite_27: 5269928215675929802
+      Neon violet pressure plate sprite_3: -8105022826772573938
+      Neon violet pressure plate sprite_4: 8070704356361021189
+      Neon violet pressure plate sprite_5: 1202588925292943789
+      Neon violet pressure plate sprite_6: -721768926350648118
+      Neon violet pressure plate sprite_7: -5202021253773483913
+      Neon violet pressure plate sprite_8: 2489723771299221246
+      Neon violet pressure plate sprite_9: -5015458320885489772
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

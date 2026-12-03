@@ -1,0 +1,1716 @@
+fileFormatVersion: 2
+guid: 8ca04afa167492d489a0341c49b32346
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3083468191768417075
+    second: Neon tangerine floor pressure plate_0
+  - first:
+      213: -4276821978561791927
+    second: Neon tangerine floor pressure plate_1
+  - first:
+      213: -3239750230466646128
+    second: Neon tangerine floor pressure plate_2
+  - first:
+      213: -1712989392641959001
+    second: Neon tangerine floor pressure plate_3
+  - first:
+      213: 7454254234271531763
+    second: Neon tangerine floor pressure plate_4
+  - first:
+      213: 1957382882735946349
+    second: Neon tangerine floor pressure plate_5
+  - first:
+      213: -6917570294781388012
+    second: Neon tangerine floor pressure plate_6
+  - first:
+      213: 7557437541698998388
+    second: Neon tangerine floor pressure plate_7
+  - first:
+      213: 8222842874170027920
+    second: Neon tangerine floor pressure plate_8
+  - first:
+      213: 7550901144819179132
+    second: Neon tangerine floor pressure plate_9
+  - first:
+      213: 1877096461677808714
+    second: Neon tangerine floor pressure plate_10
+  - first:
+      213: 7809840004240351458
+    second: Neon tangerine floor pressure plate_11
+  - first:
+      213: 6857716453475524826
+    second: Neon tangerine floor pressure plate_12
+  - first:
+      213: 5389087764628612288
+    second: Neon tangerine floor pressure plate_13
+  - first:
+      213: 8506305271377592821
+    second: Neon tangerine floor pressure plate_14
+  - first:
+      213: 948920409548609505
+    second: Neon tangerine floor pressure plate_15
+  - first:
+      213: -6492880580915124326
+    second: Neon tangerine floor pressure plate_16
+  - first:
+      213: 5919359664182372746
+    second: Neon tangerine floor pressure plate_17
+  - first:
+      213: 489786740502780563
+    second: Neon tangerine floor pressure plate_18
+  - first:
+      213: 4570044132528171816
+    second: Neon tangerine floor pressure plate_19
+  - first:
+      213: -2746183431290877109
+    second: Neon tangerine floor pressure plate_20
+  - first:
+      213: -491673760693745692
+    second: Neon tangerine floor pressure plate_21
+  - first:
+      213: 5521923852827773442
+    second: Neon tangerine floor pressure plate_22
+  - first:
+      213: 4797978045435218404
+    second: Neon tangerine floor pressure plate_23
+  - first:
+      213: 6938357572591185106
+    second: Neon tangerine floor pressure plate_24
+  - first:
+      213: -4158604585435265564
+    second: Neon tangerine floor pressure plate_25
+  - first:
+      213: -4590713574115649288
+    second: Neon tangerine floor pressure plate_26
+  - first:
+      213: 5337540190239059198
+    second: Neon tangerine floor pressure plate_27
+  - first:
+      213: -4365139086511014978
+    second: Neon tangerine floor pressure plate_28
+  - first:
+      213: 1835500361938803741
+    second: Neon tangerine floor pressure plate_29
+  - first:
+      213: -5967317141490381130
+    second: Neon tangerine floor pressure plate_30
+  - first:
+      213: -8211345790711375735
+    second: Neon tangerine floor pressure plate_31
+  - first:
+      213: -8530288713903895018
+    second: Neon tangerine floor pressure plate_32
+  - first:
+      213: -1159059999062650119
+    second: Neon tangerine floor pressure plate_33
+  - first:
+      213: 6830366108696029868
+    second: Neon tangerine floor pressure plate_34
+  - first:
+      213: -5568282936661046614
+    second: Neon tangerine floor pressure plate_35
+  - first:
+      213: 1800746531597050053
+    second: Neon tangerine floor pressure plate_36
+  - first:
+      213: -8595039318076629847
+    second: Neon tangerine floor pressure plate_37
+  - first:
+      213: -674218195478601358
+    second: Neon tangerine floor pressure plate_38
+  - first:
+      213: -5214419315551170827
+    second: Neon tangerine floor pressure plate_39
+  - first:
+      213: 2865229374567662834
+    second: Neon tangerine floor pressure plate_40
+  - first:
+      213: 7430345944396341242
+    second: Neon tangerine floor pressure plate_41
+  - first:
+      213: 8753392088041452601
+    second: Neon tangerine floor pressure plate_42
+  - first:
+      213: -1534604400450839658
+    second: Neon tangerine floor pressure plate_43
+  - first:
+      213: -3536068124346121470
+    second: Neon tangerine floor pressure plate_44
+  - first:
+      213: -7676187680414520634
+    second: Neon tangerine floor pressure plate_45
+  - first:
+      213: -8291279616644722990
+    second: Neon tangerine floor pressure plate_46
+  - first:
+      213: -5556351063667823411
+    second: Neon tangerine floor pressure plate_47
+  - first:
+      213: 2300915020378188555
+    second: Neon tangerine floor pressure plate_48
+  - first:
+      213: -8276813279551472737
+    second: Neon tangerine floor pressure plate_49
+  - first:
+      213: 5252735921532277181
+    second: Neon tangerine floor pressure plate_50
+  - first:
+      213: -7123229444864598439
+    second: Neon tangerine floor pressure plate_51
+  - first:
+      213: 6366077110135485672
+    second: Neon tangerine floor pressure plate_52
+  - first:
+      213: -6850550548523958341
+    second: Neon tangerine floor pressure plate_53
+  - first:
+      213: 1163040122711619385
+    second: Neon tangerine floor pressure plate_54
+  - first:
+      213: -3847255900330704029
+    second: Neon tangerine floor pressure plate_55
+  - first:
+      213: -7591186178044649143
+    second: Neon tangerine floor pressure plate_56
+  - first:
+      213: 3494411868984805407
+    second: Neon tangerine floor pressure plate_57
+  - first:
+      213: 1447817605287536467
+    second: Neon tangerine floor pressure plate_58
+  - first:
+      213: -3333870117964460879
+    second: Neon tangerine floor pressure plate_59
+  - first:
+      213: -7557819706551661499
+    second: Neon tangerine floor pressure plate_60
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_0
+      rect:
+        serializedVersion: 2
+        x: 216
+        y: 661
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc6d6934025535d0800000000000000
+      internalID: -3083468191768417075
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_1
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 677
+        width: 33
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 948bd30f11da5a4c0800000000000000
+      internalID: -4276821978561791927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_2
+      rect:
+        serializedVersion: 2
+        x: 263
+        y: 677
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fab0094581a03d0800000000000000
+      internalID: -3239750230466646128
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_3
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 651
+        width: 72
+        height: 49
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7ab5093293d3a38e0800000000000000
+      internalID: -1712989392641959001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_4
+      rect:
+        serializedVersion: 2
+        x: 402
+        y: 618
+        width: 46
+        height: 74
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f2c4335bb4d27760800000000000000
+      internalID: 7454254234271531763
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_5
+      rect:
+        serializedVersion: 2
+        x: 440
+        y: 627
+        width: 12
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d6af7e67c550a2b10800000000000000
+      internalID: 1957382882735946349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_6
+      rect:
+        serializedVersion: 2
+        x: 483
+        y: 661
+        width: 107
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41bd2ceb77adfff90800000000000000
+      internalID: -6917570294781388012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_7
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 673
+        width: 27
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4709b25376961e860800000000000000
+      internalID: 7557437541698998388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_8
+      rect:
+        serializedVersion: 2
+        x: 746
+        y: 592
+        width: 128
+        height: 108
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 09fa1ce07086d1270800000000000000
+      internalID: 8222842874170027920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_9
+      rect:
+        serializedVersion: 2
+        x: 869
+        y: 661
+        width: 150
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c7e9907b5903ac860800000000000000
+      internalID: 7550901144819179132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_10
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 663
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4cc27f5949cc0a10800000000000000
+      internalID: 1877096461677808714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_11
+      rect:
+        serializedVersion: 2
+        x: 1046
+        y: 644
+        width: 17
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0a1650b10226c60800000000000000
+      internalID: 7809840004240351458
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_12
+      rect:
+        serializedVersion: 2
+        x: 1072
+        y: 653
+        width: 156
+        height: 45
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad0a2cbd7c08b2f50800000000000000
+      internalID: 6857716453475524826
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_13
+      rect:
+        serializedVersion: 2
+        x: 1275
+        y: 659
+        width: 19
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c4a712f4c2e9ca40800000000000000
+      internalID: 5389087764628612288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_14
+      rect:
+        serializedVersion: 2
+        x: 1295
+        y: 691
+        width: 21
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f18e7373977c0670800000000000000
+      internalID: 8506305271377592821
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_15
+      rect:
+        serializedVersion: 2
+        x: 1339
+        y: 659
+        width: 48
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e7534bb51e3b2d00800000000000000
+      internalID: 948920409548609505
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_16
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 691
+        width: 24
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a97a58d2387a4e5a0800000000000000
+      internalID: -6492880580915124326
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_17
+      rect:
+        serializedVersion: 2
+        x: 1390
+        y: 659
+        width: 13
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a89ad51a04ac52250800000000000000
+      internalID: 5919359664182372746
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_18
+      rect:
+        serializedVersion: 2
+        x: 1426
+        y: 594
+        width: 99
+        height: 106
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39a5d5b02721cc600800000000000000
+      internalID: 489786740502780563
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_19
+      rect:
+        serializedVersion: 2
+        x: 1526
+        y: 677
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b2337ecee0c6f30800000000000000
+      internalID: 4570044132528171816
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_20
+      rect:
+        serializedVersion: 2
+        x: 1571
+        y: 658
+        width: 33
+        height: 40
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b4b08d918b893e9d0800000000000000
+      internalID: -2746183431290877109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_21
+      rect:
+        serializedVersion: 2
+        x: 1649
+        y: 677
+        width: 120
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e70874d1593d29f0800000000000000
+      internalID: -491673760693745692
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_22
+      rect:
+        serializedVersion: 2
+        x: 1736
+        y: 586
+        width: 55
+        height: 113
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20a4e8cdc70d1ac40800000000000000
+      internalID: 5521923852827773442
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_23
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 690
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e90a4e8c97d59240800000000000000
+      internalID: 4797978045435218404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_24
+      rect:
+        serializedVersion: 2
+        x: 1794
+        y: 586
+        width: 73
+        height: 112
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2dc60f6837ff94060800000000000000
+      internalID: 6938357572591185106
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_25
+      rect:
+        serializedVersion: 2
+        x: 1864
+        y: 642
+        width: 148
+        height: 59
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e502dba92ba946c0800000000000000
+      internalID: -4158604585435265564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_26
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 25
+        width: 2128
+        height: 564
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8f8d545b3528a40c0800000000000000
+      internalID: -4590713574115649288
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_27
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 548
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: efce1950680c21a40800000000000000
+      internalID: 5337540190239059198
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_28
+      rect:
+        serializedVersion: 2
+        x: 1182
+        y: 140
+        width: 8
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebb7659d029eb63c0800000000000000
+      internalID: -4365139086511014978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_29
+      rect:
+        serializedVersion: 2
+        x: 185
+        y: 128
+        width: 15
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d1c9672bad1097910800000000000000
+      internalID: 1835500361938803741
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_30
+      rect:
+        serializedVersion: 2
+        x: 1540
+        y: 128
+        width: 14
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6becd5f0da4df2da0800000000000000
+      internalID: -5967317141490381130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_31
+      rect:
+        serializedVersion: 2
+        x: 493
+        y: 94
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 988dfb842807b0e80800000000000000
+      internalID: -8211345790711375735
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_32
+      rect:
+        serializedVersion: 2
+        x: 684
+        y: 95
+        width: 23
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 61e0c303c935e9980800000000000000
+      internalID: -8530288713903895018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_33
+      rect:
+        serializedVersion: 2
+        x: 994
+        y: 106
+        width: 7
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f2918262113aefe0800000000000000
+      internalID: -1159059999062650119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_34
+      rect:
+        serializedVersion: 2
+        x: 995
+        y: 96
+        width: 6
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: caaa1ba79c55ace50800000000000000
+      internalID: 6830366108696029868
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_35
+      rect:
+        serializedVersion: 2
+        x: 1000
+        y: 94
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aaa037fcb2c79b2b0800000000000000
+      internalID: -5568282936661046614
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_36
+      rect:
+        serializedVersion: 2
+        x: 1229
+        y: 102
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0eb520e698df810800000000000000
+      internalID: 1800746531597050053
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_37
+      rect:
+        serializedVersion: 2
+        x: 1285
+        y: 103
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9acd687574948b880800000000000000
+      internalID: -8595039318076629847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_38
+      rect:
+        serializedVersion: 2
+        x: 1365
+        y: 73
+        width: 54
+        height: 46
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 271a4659f12b4a6f0800000000000000
+      internalID: -674218195478601358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_39
+      rect:
+        serializedVersion: 2
+        x: 1544
+        y: 97
+        width: 12
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fe03aa7249a2a7b0800000000000000
+      internalID: -5214419315551170827
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_40
+      rect:
+        serializedVersion: 2
+        x: 1567
+        y: 98
+        width: 17
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f4ce1f7fe653c720800000000000000
+      internalID: 2865229374567662834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_41
+      rect:
+        serializedVersion: 2
+        x: 1591
+        y: 101
+        width: 11
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aff120ec444ed1760800000000000000
+      internalID: 7430345944396341242
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_42
+      rect:
+        serializedVersion: 2
+        x: 2091
+        y: 103
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 934fc630abb4a7970800000000000000
+      internalID: 8753392088041452601
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_43
+      rect:
+        serializedVersion: 2
+        x: 2097
+        y: 103
+        width: 8
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b5060bd6df3bae0800000000000000
+      internalID: -1534604400450839658
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_44
+      rect:
+        serializedVersion: 2
+        x: 343
+        y: 73
+        width: 26
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20384ca96cc5deec0800000000000000
+      internalID: -3536068124346121470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_45
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 79
+        width: 29
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6caa9af89f3b87590800000000000000
+      internalID: -7676187680414520634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_46
+      rect:
+        serializedVersion: 2
+        x: 985
+        y: 99
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2de44742e157fec80800000000000000
+      internalID: -8291279616644722990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_47
+      rect:
+        serializedVersion: 2
+        x: 1088
+        y: 78
+        width: 35
+        height: 23
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcc27ba7520e3e2b0800000000000000
+      internalID: -5556351063667823411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_48
+      rect:
+        serializedVersion: 2
+        x: 1140
+        y: 74
+        width: 34
+        height: 25
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0ba000350e7eef10800000000000000
+      internalID: 2300915020378188555
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_49
+      rect:
+        serializedVersion: 2
+        x: 1263
+        y: 96
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9b3918bc2ad22d80800000000000000
+      internalID: -8276813279551472737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_50
+      rect:
+        serializedVersion: 2
+        x: 1693
+        y: 80
+        width: 16
+        height: 20
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: db19ddd8d7775e840800000000000000
+      internalID: 5252735921532277181
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_51
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 79
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95e1e357f84352d90800000000000000
+      internalID: -7123229444864598439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_52
+      rect:
+        serializedVersion: 2
+        x: 885
+        y: 79
+        width: 15
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e4fe5a1769d85850800000000000000
+      internalID: 6366077110135485672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_53
+      rect:
+        serializedVersion: 2
+        x: 996
+        y: 79
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bbf3f576294fde0a0800000000000000
+      internalID: -6850550548523958341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_54
+      rect:
+        serializedVersion: 2
+        x: 1170
+        y: 82
+        width: 14
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 937b0cd54d2f32010800000000000000
+      internalID: 1163040122711619385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_55
+      rect:
+        serializedVersion: 2
+        x: 1237
+        y: 77
+        width: 25
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 36343cc642dcb9ac0800000000000000
+      internalID: -3847255900330704029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_56
+      rect:
+        serializedVersion: 2
+        x: 1303
+        y: 79
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9412bc11460b6a690800000000000000
+      internalID: -7591186178044649143
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_57
+      rect:
+        serializedVersion: 2
+        x: 1319
+        y: 83
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f188fb5a415ae7030800000000000000
+      internalID: 3494411868984805407
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_58
+      rect:
+        serializedVersion: 2
+        x: 386
+        y: 63
+        width: 7
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35768bee07ea71410800000000000000
+      internalID: 1447817605287536467
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_59
+      rect:
+        serializedVersion: 2
+        x: 1169
+        y: 69
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bc40739ac6bbb1d0800000000000000
+      internalID: -3333870117964460879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Neon tangerine floor pressure plate_60
+      rect:
+        serializedVersion: 2
+        x: 378
+        y: 33
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 54c8a8a150b3d1790800000000000000
+      internalID: -7557819706551661499
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Neon tangerine floor pressure plate_0: -3083468191768417075
+      Neon tangerine floor pressure plate_1: -4276821978561791927
+      Neon tangerine floor pressure plate_10: 1877096461677808714
+      Neon tangerine floor pressure plate_11: 7809840004240351458
+      Neon tangerine floor pressure plate_12: 6857716453475524826
+      Neon tangerine floor pressure plate_13: 5389087764628612288
+      Neon tangerine floor pressure plate_14: 8506305271377592821
+      Neon tangerine floor pressure plate_15: 948920409548609505
+      Neon tangerine floor pressure plate_16: -6492880580915124326
+      Neon tangerine floor pressure plate_17: 5919359664182372746
+      Neon tangerine floor pressure plate_18: 489786740502780563
+      Neon tangerine floor pressure plate_19: 4570044132528171816
+      Neon tangerine floor pressure plate_2: -3239750230466646128
+      Neon tangerine floor pressure plate_20: -2746183431290877109
+      Neon tangerine floor pressure plate_21: -491673760693745692
+      Neon tangerine floor pressure plate_22: 5521923852827773442
+      Neon tangerine floor pressure plate_23: 4797978045435218404
+      Neon tangerine floor pressure plate_24: 6938357572591185106
+      Neon tangerine floor pressure plate_25: -4158604585435265564
+      Neon tangerine floor pressure plate_26: -4590713574115649288
+      Neon tangerine floor pressure plate_27: 5337540190239059198
+      Neon tangerine floor pressure plate_28: -4365139086511014978
+      Neon tangerine floor pressure plate_29: 1835500361938803741
+      Neon tangerine floor pressure plate_3: -1712989392641959001
+      Neon tangerine floor pressure plate_30: -5967317141490381130
+      Neon tangerine floor pressure plate_31: -8211345790711375735
+      Neon tangerine floor pressure plate_32: -8530288713903895018
+      Neon tangerine floor pressure plate_33: -1159059999062650119
+      Neon tangerine floor pressure plate_34: 6830366108696029868
+      Neon tangerine floor pressure plate_35: -5568282936661046614
+      Neon tangerine floor pressure plate_36: 1800746531597050053
+      Neon tangerine floor pressure plate_37: -8595039318076629847
+      Neon tangerine floor pressure plate_38: -674218195478601358
+      Neon tangerine floor pressure plate_39: -5214419315551170827
+      Neon tangerine floor pressure plate_4: 7454254234271531763
+      Neon tangerine floor pressure plate_40: 2865229374567662834
+      Neon tangerine floor pressure plate_41: 7430345944396341242
+      Neon tangerine floor pressure plate_42: 8753392088041452601
+      Neon tangerine floor pressure plate_43: -1534604400450839658
+      Neon tangerine floor pressure plate_44: -3536068124346121470
+      Neon tangerine floor pressure plate_45: -7676187680414520634
+      Neon tangerine floor pressure plate_46: -8291279616644722990
+      Neon tangerine floor pressure plate_47: -5556351063667823411
+      Neon tangerine floor pressure plate_48: 2300915020378188555
+      Neon tangerine floor pressure plate_49: -8276813279551472737
+      Neon tangerine floor pressure plate_5: 1957382882735946349
+      Neon tangerine floor pressure plate_50: 5252735921532277181
+      Neon tangerine floor pressure plate_51: -7123229444864598439
+      Neon tangerine floor pressure plate_52: 6366077110135485672
+      Neon tangerine floor pressure plate_53: -6850550548523958341
+      Neon tangerine floor pressure plate_54: 1163040122711619385
+      Neon tangerine floor pressure plate_55: -3847255900330704029
+      Neon tangerine floor pressure plate_56: -7591186178044649143
+      Neon tangerine floor pressure plate_57: 3494411868984805407
+      Neon tangerine floor pressure plate_58: 1447817605287536467
+      Neon tangerine floor pressure plate_59: -3333870117964460879
+      Neon tangerine floor pressure plate_6: -6917570294781388012
+      Neon tangerine floor pressure plate_60: -7557819706551661499
+      Neon tangerine floor pressure plate_7: 7557437541698998388
+      Neon tangerine floor pressure plate_8: 8222842874170027920
+      Neon tangerine floor pressure plate_9: 7550901144819179132
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

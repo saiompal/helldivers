@@ -1,0 +1,884 @@
+fileFormatVersion: 2
+guid: 219b1fff6383b64469f4c1ab64b887b8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6500291215990605638
+    second: Electric lemon pressure plate sprite_0
+  - first:
+      213: 9012561432165370929
+    second: Electric lemon pressure plate sprite_1
+  - first:
+      213: -726455481802315059
+    second: Electric lemon pressure plate sprite_2
+  - first:
+      213: 4671539921680849050
+    second: Electric lemon pressure plate sprite_3
+  - first:
+      213: 1168215296381986871
+    second: Electric lemon pressure plate sprite_4
+  - first:
+      213: -3637324600688836943
+    second: Electric lemon pressure plate sprite_5
+  - first:
+      213: 7925052550517339202
+    second: Electric lemon pressure plate sprite_6
+  - first:
+      213: -2387084820227317719
+    second: Electric lemon pressure plate sprite_7
+  - first:
+      213: 3111842779990623675
+    second: Electric lemon pressure plate sprite_8
+  - first:
+      213: 8312792890705803723
+    second: Electric lemon pressure plate sprite_9
+  - first:
+      213: 5667523950977400473
+    second: Electric lemon pressure plate sprite_10
+  - first:
+      213: 7897591674063675256
+    second: Electric lemon pressure plate sprite_11
+  - first:
+      213: 8100868574785403250
+    second: Electric lemon pressure plate sprite_12
+  - first:
+      213: 8599363308865900885
+    second: Electric lemon pressure plate sprite_13
+  - first:
+      213: -4840843092602037737
+    second: Electric lemon pressure plate sprite_14
+  - first:
+      213: 1854179808187055038
+    second: Electric lemon pressure plate sprite_15
+  - first:
+      213: 494050550804029564
+    second: Electric lemon pressure plate sprite_16
+  - first:
+      213: -1580682939056373843
+    second: Electric lemon pressure plate sprite_17
+  - first:
+      213: -2555922449832016279
+    second: Electric lemon pressure plate sprite_18
+  - first:
+      213: -8811293779461430802
+    second: Electric lemon pressure plate sprite_19
+  - first:
+      213: -4642995517500646511
+    second: Electric lemon pressure plate sprite_20
+  - first:
+      213: 1705019748468811114
+    second: Electric lemon pressure plate sprite_21
+  - first:
+      213: -2230312988252793945
+    second: Electric lemon pressure plate sprite_22
+  - first:
+      213: 5382467133971022552
+    second: Electric lemon pressure plate sprite_23
+  - first:
+      213: -3063660440886826063
+    second: Electric lemon pressure plate sprite_24
+  - first:
+      213: 7133413902170626410
+    second: Electric lemon pressure plate sprite_25
+  - first:
+      213: 2138293343488514263
+    second: Electric lemon pressure plate sprite_26
+  - first:
+      213: 3291051479133972674
+    second: Electric lemon pressure plate sprite_27
+  - first:
+      213: 5707035669869378149
+    second: Electric lemon pressure plate sprite_28
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_0
+      rect:
+        serializedVersion: 2
+        x: 45
+        y: 59
+        width: 2106
+        height: 614
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab8b94e34935ac5a0800000000000000
+      internalID: -6500291215990605638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_1
+      rect:
+        serializedVersion: 2
+        x: 800
+        y: 659
+        width: 20
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c4a983fdc031d70800000000000000
+      internalID: 9012561432165370929
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_2
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 635
+        width: 24
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dcaa906969c1be5f0800000000000000
+      internalID: -726455481802315059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_3
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 648
+        width: 40
+        height: 26
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a98d7d1dec4a4d040800000000000000
+      internalID: 4671539921680849050
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_4
+      rect:
+        serializedVersion: 2
+        x: 1118
+        y: 667
+        width: 108
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 738a6026f95563010800000000000000
+      internalID: 1168215296381986871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_5
+      rect:
+        serializedVersion: 2
+        x: 1373
+        y: 659
+        width: 52
+        height: 19
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bef62b0c80a58dc0800000000000000
+      internalID: -3637324600688836943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_6
+      rect:
+        serializedVersion: 2
+        x: 1762
+        y: 666
+        width: 77
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 244b3e35e417bfd60800000000000000
+      internalID: 7925052550517339202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_7
+      rect:
+        serializedVersion: 2
+        x: 907
+        y: 635
+        width: 8
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 920af99d00f5fded0800000000000000
+      internalID: -2387084820227317719
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_8
+      rect:
+        serializedVersion: 2
+        x: 1078
+        y: 625
+        width: 31
+        height: 30
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bb5843a658c7f2b20800000000000000
+      internalID: 3111842779990623675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_9
+      rect:
+        serializedVersion: 2
+        x: 1450
+        y: 646
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc979ed4719fc5370800000000000000
+      internalID: 8312792890705803723
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_10
+      rect:
+        serializedVersion: 2
+        x: 1158
+        y: 637
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 99eb60e610717ae40800000000000000
+      internalID: 5667523950977400473
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_11
+      rect:
+        serializedVersion: 2
+        x: 1165
+        y: 626
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87fd5a9c8c1e99d60800000000000000
+      internalID: 7897591674063675256
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_12
+      rect:
+        serializedVersion: 2
+        x: 1826
+        y: 627
+        width: 7
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 279753c6c011c6070800000000000000
+      internalID: 8100868574785403250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_13
+      rect:
+        serializedVersion: 2
+        x: 328
+        y: 617
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 551da773e53175770800000000000000
+      internalID: 8599363308865900885
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_14
+      rect:
+        serializedVersion: 2
+        x: 812
+        y: 628
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71a5d0ceaded1dcb0800000000000000
+      internalID: -4840843092602037737
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_15
+      rect:
+        serializedVersion: 2
+        x: 601
+        y: 132
+        width: 9
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbf0b036be5bb910800000000000000
+      internalID: 1854179808187055038
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_16
+      rect:
+        serializedVersion: 2
+        x: 634
+        y: 110
+        width: 31
+        height: 28
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c70a2cdbb583bd600800000000000000
+      internalID: 494050550804029564
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_17
+      rect:
+        serializedVersion: 2
+        x: 875
+        y: 134
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daf3603ed39401ae0800000000000000
+      internalID: -1580682939056373843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_18
+      rect:
+        serializedVersion: 2
+        x: 1595
+        y: 130
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9660150e21a878cd0800000000000000
+      internalID: -2555922449832016279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_19
+      rect:
+        serializedVersion: 2
+        x: 113
+        y: 114
+        width: 7
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee1a797edfef7b580800000000000000
+      internalID: -8811293779461430802
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_20
+      rect:
+        serializedVersion: 2
+        x: 127
+        y: 112
+        width: 14
+        height: 21
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 19b94ad2d24c09fb0800000000000000
+      internalID: -4642995517500646511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_21
+      rect:
+        serializedVersion: 2
+        x: 1631
+        y: 112
+        width: 9
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a65628a7d6279a710800000000000000
+      internalID: 1705019748468811114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_22
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 95
+        width: 7
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7a3904567265c01e0800000000000000
+      internalID: -2230312988252793945
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_23
+      rect:
+        serializedVersion: 2
+        x: 816
+        y: 97
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d2ce8f375d52ba40800000000000000
+      internalID: 5382467133971022552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_24
+      rect:
+        serializedVersion: 2
+        x: 981
+        y: 99
+        width: 7
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1bb268c9f01bb75d0800000000000000
+      internalID: -3063660440886826063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_25
+      rect:
+        serializedVersion: 2
+        x: 989
+        y: 97
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6996ba462afef260800000000000000
+      internalID: 7133413902170626410
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_26
+      rect:
+        serializedVersion: 2
+        x: 1003
+        y: 101
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7d8173c777ebcad10800000000000000
+      internalID: 2138293343488514263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_27
+      rect:
+        serializedVersion: 2
+        x: 1166
+        y: 96
+        width: 6
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c8ed4f22e92cad20800000000000000
+      internalID: 3291051479133972674
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Electric lemon pressure plate sprite_28
+      rect:
+        serializedVersion: 2
+        x: 1173
+        y: 95
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56a3c0f54b6733f40800000000000000
+      internalID: 5707035669869378149
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Electric lemon pressure plate sprite_0: -6500291215990605638
+      Electric lemon pressure plate sprite_1: 9012561432165370929
+      Electric lemon pressure plate sprite_10: 5667523950977400473
+      Electric lemon pressure plate sprite_11: 7897591674063675256
+      Electric lemon pressure plate sprite_12: 8100868574785403250
+      Electric lemon pressure plate sprite_13: 8599363308865900885
+      Electric lemon pressure plate sprite_14: -4840843092602037737
+      Electric lemon pressure plate sprite_15: 1854179808187055038
+      Electric lemon pressure plate sprite_16: 494050550804029564
+      Electric lemon pressure plate sprite_17: -1580682939056373843
+      Electric lemon pressure plate sprite_18: -2555922449832016279
+      Electric lemon pressure plate sprite_19: -8811293779461430802
+      Electric lemon pressure plate sprite_2: -726455481802315059
+      Electric lemon pressure plate sprite_20: -4642995517500646511
+      Electric lemon pressure plate sprite_21: 1705019748468811114
+      Electric lemon pressure plate sprite_22: -2230312988252793945
+      Electric lemon pressure plate sprite_23: 5382467133971022552
+      Electric lemon pressure plate sprite_24: -3063660440886826063
+      Electric lemon pressure plate sprite_25: 7133413902170626410
+      Electric lemon pressure plate sprite_26: 2138293343488514263
+      Electric lemon pressure plate sprite_27: 3291051479133972674
+      Electric lemon pressure plate sprite_28: 5707035669869378149
+      Electric lemon pressure plate sprite_3: 4671539921680849050
+      Electric lemon pressure plate sprite_4: 1168215296381986871
+      Electric lemon pressure plate sprite_5: -3637324600688836943
+      Electric lemon pressure plate sprite_6: 7925052550517339202
+      Electric lemon pressure plate sprite_7: -2387084820227317719
+      Electric lemon pressure plate sprite_8: 3111842779990623675
+      Electric lemon pressure plate sprite_9: 8312792890705803723
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
