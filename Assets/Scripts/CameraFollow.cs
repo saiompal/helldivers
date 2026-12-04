@@ -28,6 +28,13 @@ public class CameraFollow : MonoBehaviour
     [SerializeField, Min(0.05f)] private float revealZoomSeconds = 0.25f;
     [SerializeField, Min(0.05f)] private float zoomSeconds = 1f;
     [SerializeField, Min(0f)] private float followSmoothing = 0.12f;
+    [Tooltip("Small movements inside this area do not move the camera.")]
+    [SerializeField] private Vector2 followDeadZone = new Vector2(.5f, .7f);
+    [SerializeField, Min(.01f)] private float verticalFollowSmoothing = .2f;
+    [Tooltip("Optional map confinement. Off keeps gameplay framing centred on the player at map edges and after flips.")]
+    [SerializeField] private bool confineFollowToMap;
+    [Tooltip("Minimum space around the player when clamping to the map artwork.")]
+    [SerializeField, Min(0f)] private float playerEdgePadding = 1.5f;
 
     [Header("HUD")]
     [Tooltip("Share of the screen height covered by the top HUD bar.")]
@@ -44,6 +51,11 @@ public class CameraFollow : MonoBehaviour
     private float targetFollowSize;
     private Vector2 focus;
     private Vector2 focusVelocity;
+    private Vector2 followPosition;
+    private Vector2 turnCameraOffset;
+    private Collider2D targetCollider;
+    private float revealVelocity;
+    private bool wasTurning;
     private bool fitCompletion;
     private float TopShare => autoFitThisLevel ? Mathf.Max(topBarShare, minimumTopShare) : topBarShare;
     private float BottomShare => autoFitThisLevel ? Mathf.Max(bottomBarShare, minimumBottomShare) : bottomBarShare;
@@ -61,7 +73,9 @@ public class CameraFollow : MonoBehaviour
 
         if (target != null)
         {
-            focus = target.position;
+            targetCollider = target.GetComponent<Collider2D>();
+            focus = PlayerCenter();
+            followPosition = PositionFor(focus, followSize);
         }
     }
 
@@ -73,9 +87,14 @@ public class CameraFollow : MonoBehaviour
     public void SnapToPlayer()
     {
         if (target == null) return;
-        focus = target.position;
+        focus = PlayerCenter();
         focusVelocity = Vector2.zero;
-        if (view != null && targetBlend > 0f) transform.position = PositionFor(focus, view.orthographicSize);
+        wasTurning = false;
+        if (view != null)
+        {
+            followPosition = PositionFor(focus, view.orthographicSize);
+            if (targetBlend > 0f) transform.position = new Vector3(followPosition.x, followPosition.y, transform.position.z);
+        }
     }
 
     public void ShowOverview(float footerShare = 0f)
@@ -99,8 +118,13 @@ public class CameraFollow : MonoBehaviour
         bottomBarShare = Mathf.Clamp(bottomShare, 0f, 0.5f);
     }
 
-    private void LateUpdate()
+    private void LateUpdate() => Tick(Time.deltaTime);
+
+    private void Tick(float deltaTime)
     {
+        // SmoothDamp must not run with zero delta time: its velocity can become
+        // NaN, which would corrupt the follow state when a paused game resumes.
+        if (deltaTime <= 0f || (GameManager.Instance != null && GameManager.Instance.IsPaused)) return;
         if ((fitCompletion || autoFitThisLevel) && mapBounds != null)
         {
             Bounds bounds = mapBounds.bounds;
@@ -115,34 +139,65 @@ public class CameraFollow : MonoBehaviour
             return;
         }
 
-        blend = Mathf.MoveTowards(blend, targetBlend, Time.deltaTime / zoomSeconds);
+        blend = Mathf.MoveTowards(blend, targetBlend, deltaTime / zoomSeconds);
         float eased = blend * blend * (3f - 2f * blend);
-        float revealZoomSpeed = Mathf.Abs(revealSize - followSize) /
-                                Mathf.Max(0.05f, revealZoomSeconds);
-        currentFollowSize = Mathf.MoveTowards(
-            currentFollowSize,
-            targetFollowSize,
-            revealZoomSpeed * Time.deltaTime
-        );
+        currentFollowSize = Mathf.SmoothDamp(currentFollowSize, targetFollowSize,
+            ref revealVelocity, revealZoomSeconds, Mathf.Infinity, deltaTime);
+        float size = Mathf.Lerp(overviewSize, currentFollowSize, eased);
+        Vector2 actor = PlayerCenter();
 
         // While the map turns the player swings across it, so follow them
         // exactly; smoothing would sweep the view over the whole map.
         bool turning = mapFlip != null && mapFlip.IsTurning;
-        if (turning || followSmoothing <= 0f)
+        if (turning && targetBlend > 0f)
         {
-            focus = target.position;
+            // Keep the player's screen position steady throughout the turn.
+            // Rotating sprite AABBs must not reclamp the view midway through it.
+            if (!wasTurning) turnCameraOffset = (Vector2)transform.position - actor;
+            followPosition = actor + turnCameraOffset;
+            focus = actor;
+            focusVelocity = Vector2.zero;
+            wasTurning = true;
+            view.orthographicSize = size;
+            transform.position = new Vector3(followPosition.x, followPosition.y, transform.position.z);
+            return;
+        }
+        if (wasTurning)
+        {
+            focus = (Vector2)transform.position - Vector2.up * (size * (TopShare - BottomShare));
+            wasTurning = false;
+        }
+        focus.x = Mathf.Clamp(focus.x, actor.x - Mathf.Max(0, followDeadZone.x), actor.x + Mathf.Max(0, followDeadZone.x));
+        focus.y = Mathf.Clamp(focus.y, actor.y - Mathf.Max(0, followDeadZone.y), actor.y + Mathf.Max(0, followDeadZone.y));
+
+        Vector2 desired = PositionFor(focus, size);
+        if (followSmoothing <= 0f)
+        {
+            followPosition = desired;
             focusVelocity = Vector2.zero;
         }
         else
         {
-            focus = Vector2.SmoothDamp(focus, target.position, ref focusVelocity, followSmoothing);
+            // Smooth after clamping, so edges, zooms and section changes cannot
+            // bypass damping. Catch up gently on a long fall to retain visibility.
+            float verticalGap = Mathf.Abs(actor.y - (followPosition.y - size * (TopShare - BottomShare)));
+            float verticalTime = Mathf.Lerp(verticalFollowSmoothing, .06f, Mathf.InverseLerp(1f, 2.5f, verticalGap));
+            followPosition.x = Mathf.SmoothDamp(followPosition.x, desired.x, ref focusVelocity.x,
+                followSmoothing, Mathf.Infinity, deltaTime);
+            followPosition.y = Mathf.SmoothDamp(followPosition.y, desired.y, ref focusVelocity.y,
+                verticalTime, Mathf.Infinity, deltaTime);
         }
 
-        float size = Mathf.Lerp(overviewSize, currentFollowSize, eased);
-        Vector3 followPosition = PositionFor(focus, size);
-
         view.orthographicSize = size;
-        transform.position = Vector3.Lerp(overviewPosition, followPosition, eased);
+        transform.position = Vector3.Lerp(overviewPosition,
+            new Vector3(followPosition.x, followPosition.y, transform.position.z), eased);
+    }
+
+    private Vector2 PlayerCenter()
+    {
+        // A rolling body's transform orbits its offset collider. Following the
+        // interpolated collider centre removes that small circular camera wobble.
+        return targetCollider != null ? (Vector2)targetCollider.transform.TransformPoint(targetCollider.offset) : (Vector2)target.position;
     }
 
     // Where the camera sits to centre this point between the HUD bars at
@@ -152,7 +207,7 @@ public class CameraFollow : MonoBehaviour
         float halfWidth = size * view.aspect;
         float halfHeight = size * (1f - TopShare - BottomShare);
 
-        if (mapBounds != null)
+        if (confineFollowToMap && mapBounds != null)
         {
             Bounds map = mapBounds.bounds;
             float nearest = float.PositiveInfinity;
@@ -168,6 +223,9 @@ public class CameraFollow : MonoBehaviour
                 float distance = ((Vector2)section.bounds.center - point).sqrMagnitude;
                 if (distance < nearest) { nearest = distance; map = section.bounds; }
             }
+            // Background art can end inside the physical perimeter. Keep the
+            // player comfortably on screen even at those edges or after a portal.
+            map.Encapsulate(new Bounds(point, Vector3.one * (2f * playerEdgePadding)));
             point.x = ClampToRange(point.x, map.min.x + halfWidth, map.max.x - halfWidth);
             point.y = ClampToRange(point.y, map.min.y + halfHeight, map.max.y - halfHeight);
         }

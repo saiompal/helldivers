@@ -17,7 +17,7 @@
         "**/*.pdf": true,
         "**/*.mid": true,
         "**/*.midi": true,
-        "**/*.wav": true,
+        "**/*.wav": false,
         "**/*.gif": true,
         "**/*.ico": true,
         "**/*.jpg": true,

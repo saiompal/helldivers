@@ -15,7 +15,8 @@ public class MainMenu : MonoBehaviour
     private void Awake()
     {
         layout = transform.Find(LayoutName);
-        if (layout == null || layout.Find("Level Map/Level " + (LevelCatalog.Count - 1)) == null) RebuildUi();
+        if (layout == null || layout.Find("Level Map/Level " + (LevelCatalog.Count - 1)) == null ||
+            layout.Find("Home/How To Play/Q Key") == null) RebuildUi();
         Bind();
     }
     private void Start() => ShowHome();
@@ -53,26 +54,9 @@ public class MainMenu : MonoBehaviour
         close.transform.Find("Label").GetComponent<TMP_Text>().fontSize = 20;
         GameUi.Text("Heading", help.transform, "How to Play", 37, new Vector2(0, 210), new Vector2(540, 60));
         GameUi.Divider(help.transform, 165, 550);
-        Key(help.transform, "A", new Vector2(-220, 100), 62);
-        GameUi.Text("Plus", help.transform, "+", 25, new Vector2(-171, 100), new Vector2(30, 45));
-        Key(help.transform, "D", new Vector2(-121, 100), 62);
-        HelpText(help.transform, "Move Left / Right", 100);
-        Key(help.transform, "Space", new Vector2(-170, 20), 164); HelpText(help.transform, "Jump", 20);
-        Key(help.transform, "F", new Vector2(-170, -60), 62); HelpText(help.transform, "Use Light", -60);
-        Key(help.transform, "Q", new Vector2(-170, -140), 62); HelpText(help.transform, "Leave Shadow", -140);
-        Key(help.transform, "R", new Vector2(-170, -220), 62); HelpText(help.transform, "Restart", -220);
+        ControlsHelpContent.BuildRows(help.transform, 100, 80);
         var quit = GameUi.Button("Quit", root, "Quit", new Vector2(0, -445), new Vector2(220, 64), false, false);
         quit.transform.Find("Label").GetComponent<TMP_Text>().fontSize = 26;
-    }
-    private static void Key(Transform root, string text, Vector2 position, float width)
-    {
-        var key = GameUi.Shape(text + " Key", root, UiShapeGraphic.Shape.Rounded, position, new Vector2(width, 54), Color.clear, GameUi.White, 2.4f, 8);
-        GameUi.Text("Label", key.transform, text, 29, Vector2.zero, new Vector2(width, 54));
-    }
-    private static void HelpText(Transform root, string text, float y)
-    {
-        var label = GameUi.Text(text, root, text, 25, new Vector2(120, y), new Vector2(265, 54));
-        label.alignment = TextAlignmentOptions.MidlineLeft;
     }
     private static void BuildMap(Transform root)
     {

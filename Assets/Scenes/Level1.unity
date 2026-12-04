@@ -1917,7 +1917,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::CameraFollow
   target: {fileID: 1177520542}
-  mapBounds: {fileID: 0}
+  mapBounds: {fileID: 607376223}
   sectionBounds: []
   mapFlip: {fileID: 1009219351}
   autoFitThisLevel: 0
@@ -3816,6 +3816,10 @@ MonoBehaviour:
   cameraFollow: {fileID: 519420033}
   chargesText: {fileID: 264574167}
   starsText: {fileID: 878060513}
+  levelCompleteSound: {fileID: 8300000, guid: 2773c911064747ec95eddaf0ee4f5146, type: 3}
+  levelCompleteVolume: 0.65
+  teleportSound: {fileID: 8300000, guid: 55051d498d8d4d17861b012fe91008db, type: 3}
+  teleportVolume: 0.75
 --- !u!4 &1009219350
 Transform:
   m_ObjectHideFlags: 0
@@ -3852,6 +3856,8 @@ MonoBehaviour:
   turnSeconds: 0.6
   warningColor: {r: 1, g: 0.35, b: 0.3, a: 1}
   warningPulseSpeed: 12
+  countdownSound: {fileID: 8300000, guid: 8638a3e66f1f4c5297d7520e38207724, type: 3}
+  countdownVolume: 0.42
 --- !u!1 &1027527610
 GameObject:
   m_ObjectHideFlags: 0
@@ -4730,6 +4736,8 @@ MonoBehaviour:
   coyoteSeconds: 0.1
   jumpBufferSeconds: 0.12
   minimumGroundNormal: 0.45
+  jumpSound: {fileID: 8300000, guid: 554056c75e6e4d9db0fe1408862ab1a4, type: 3}
+  jumpVolume: 0.45
 --- !u!61 &1177520546
 BoxCollider2D:
   m_ObjectHideFlags: 0

@@ -1,0 +1,17 @@
+Source files supplied by the user from Mixkit.
+
+SFX_LevelComplete_Plasma.wav
+Original: mixkit-sci-fi-plasma-gun-power-up-1679.wav
+Mixkit sound ID: 1679
+Use: level completion, leading into the completed-route drawing.
+
+SFX_Teleport_Confirmation.wav
+Original: mixkit-sci-fi-confirmation-914.wav
+Mixkit sound ID: 914
+Use: one confirmation per successful portal transfer.
+
+Library: https://mixkit.co/free-sound-effects/sci-fi/
+License: Mixkit Sound Effects Free License
+https://mixkit.co/license/#sfxFree
+
+Original audio data is preserved; playback volume is configured in GameManager.

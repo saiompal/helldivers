@@ -42,10 +42,12 @@ public class PortalController : MonoBehaviour
         trajectory?.MarkWaypoint();
 
         PortalController arrivalPortal = destination.GetComponentInParent<PortalController>();
-        if (arrivalPortal != null)
+        foreach (Collider2D playerCollider in player.GetComponentsInChildren<Collider2D>())
         {
-            foreach (Collider2D playerCollider in player.GetComponentsInChildren<Collider2D>())
-                arrivalPortal.arrivingColliders.Add(playerCollider);
+            // Ignore queued contacts from the same transfer at both ends.
+            // Each portal rearms as soon as the player has physically left it.
+            arrivingColliders.Add(playerCollider);
+            if (arrivalPortal != null) arrivalPortal.arrivingColliders.Add(playerCollider);
         }
 
         player.position = destination.position;
@@ -54,5 +56,6 @@ public class PortalController : MonoBehaviour
         Physics2D.SyncTransforms();
         trajectory?.MarkWaypoint();
         Camera.main?.GetComponent<CameraFollow>()?.SnapToPlayer();
+        GameManager.Instance?.PlayTeleportSound();
     }
 }

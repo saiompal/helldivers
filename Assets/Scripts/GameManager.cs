@@ -20,6 +20,7 @@ public class GameManager : MonoBehaviour
     public bool IsPreviewing => phase == Phase.Preview;
     public bool IsPlaying => IsActive;
     public bool IsFinished => phase == Phase.Won || phase == Phase.Failed;
+    public bool IsPaused => gameplayHelp != null && gameplayHelp.IsOpen;
     public int StarsCollected => starsCollected;
     public int RevealsUsed => revealsUsed;
     public int ChargesRemaining => chargesRemaining;
@@ -29,7 +30,8 @@ public class GameManager : MonoBehaviour
     public event Action ExitUnlocked;
 
     public bool CanPlayerMove =>
-        IsActive && (mapFlip == null || !mapFlip.IsTurning);
+        IsActive && (gameplayHelp == null || !gameplayHelp.BlocksGameplayInput) &&
+        (mapFlip == null || !mapFlip.IsTurning);
 
     [Header("Level Rules")]
     [SerializeField, Min(0f)] private float previewSeconds = 5f;
@@ -53,6 +55,12 @@ public class GameManager : MonoBehaviour
     [SerializeField] private TMP_Text chargesText;
     [Tooltip("Optional. Shows stars collected out of the total.")]
     [SerializeField] private TMP_Text starsText;
+
+    [Header("Sound Effects")]
+    [SerializeField] private AudioClip levelCompleteSound;
+    [SerializeField, Range(0f, 1f)] private float levelCompleteVolume = .65f;
+    [SerializeField] private AudioClip teleportSound;
+    [SerializeField, Range(0f, 1f)] private float teleportVolume = .75f;
 
     private enum Phase
     {
@@ -88,6 +96,9 @@ public class GameManager : MonoBehaviour
     private RunTrajectory trajectory;
     private Button mobileTorchButton;
     private TMP_Text mobileTorchLabel;
+    private GameplayHelp gameplayHelp;
+    private AudioSource effectsAudio;
+    private bool effectsAudioPaused;
 
     private bool IsActive =>
         phase == Phase.Playing ||
@@ -117,6 +128,17 @@ public class GameManager : MonoBehaviour
         // state from its own Start.
         starsTotal = FindObjectsByType<StarCollectible>(FindObjectsSortMode.None).Length;
         CachePlayerVisionLight();
+
+        if (levelCompleteSound != null || teleportSound != null)
+        {
+            var soundObject = new GameObject("Gameplay Effects Audio");
+            soundObject.transform.SetParent(transform, false);
+            effectsAudio = soundObject.AddComponent<AudioSource>();
+            effectsAudio.playOnAwake = false;
+            effectsAudio.loop = false;
+            effectsAudio.spatialBlend = 0f;
+            effectsAudio.dopplerLevel = 0f;
+        }
     }
 
     private void Start()
@@ -132,6 +154,8 @@ public class GameManager : MonoBehaviour
 
         GameplayHudRuntime.Ensure(
             statusText, mapFlip, ref chargesText, ref starsText);
+        gameplayHelp = GameplayHelp.Ensure(this, statusText.canvas.rootCanvas,
+            (RectTransform)starsText.transform.parent);
         if (cameraFollow != null)
             cameraFollow.SetHudShares(0.12f, 0f);
         trajectory = gameObject.AddComponent<RunTrajectory>();
@@ -152,6 +176,11 @@ public class GameManager : MonoBehaviour
 
     private void Update()
     {
+        if (gameplayHelp != null && gameplayHelp.BlocksGameplayInput)
+        {
+            UpdateMobileTorchButton();
+            return;
+        }
         Keyboard keyboard = Keyboard.current;
 
         if (keyboard != null)
@@ -166,6 +195,22 @@ public class GameManager : MonoBehaviour
         {
             UpdateStatusText();
         }
+    }
+
+    private void LateUpdate()
+    {
+        if (effectsAudio == null) return;
+        bool paused = Time.timeScale == 0f;
+        if (paused == effectsAudioPaused) return;
+        if (paused) effectsAudio.Pause(); else effectsAudio.UnPause();
+        effectsAudioPaused = paused;
+    }
+
+    // Called after a portal has successfully moved the player.
+    public void PlayTeleportSound()
+    {
+        if (effectsAudio != null && teleportSound != null)
+            effectsAudio.PlayOneShot(teleportSound, teleportVolume);
     }
 
     private void AnimateVisionRadius()
@@ -210,6 +255,7 @@ public class GameManager : MonoBehaviour
 
     public void RequestReveal()
     {
+        if (gameplayHelp != null && gameplayHelp.BlocksGameplayInput) return;
         if (phase == Phase.Playing && chargesRemaining > 0)
             StartCoroutine(TemporaryReveal());
     }
@@ -257,7 +303,7 @@ public class GameManager : MonoBehaviour
         var icon = (RectTransform)rect.Find("Torch Icon");
         icon.sizeDelta = Vector2.one * size * .55f;
         icon.anchoredPosition = new Vector2(0, size * .12f);
-        mobileTorchButton.interactable = phase == Phase.Playing && chargesRemaining > 0;
+        mobileTorchButton.interactable = phase == Phase.Playing && chargesRemaining > 0 && !IsPaused;
         mobileTorchButton.gameObject.SetActive(!IsFinished);
     }
 
@@ -276,6 +322,7 @@ public class GameManager : MonoBehaviour
 
         while (timeRemaining > 0f)
         {
+            if (IsPaused) { yield return null; continue; }
             if (countdown != null)
             {
                 if (IsTutorial)
@@ -645,7 +692,13 @@ public class GameManager : MonoBehaviour
         {
             cameraFollow.ShowOverview(outcome == Phase.Won ? .16f : 0f);
         }
-        if (outcome == Phase.Won) trajectory?.ShowCompletedRoute();
+        if (outcome == Phase.Won)
+        {
+            // The power-up begins with the pullback and leads into the route reveal.
+            if (effectsAudio != null && levelCompleteSound != null)
+                effectsAudio.PlayOneShot(levelCompleteSound, levelCompleteVolume);
+            trajectory?.ShowCompletedRoute();
+        }
         else trajectory?.Clear();
     }
 

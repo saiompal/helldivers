@@ -125,11 +125,15 @@ internal static class TrajectoryChecks
     {
         Camera camera = Camera.main;
         camera.aspect = aspect;
-        follow.SendMessage("LateUpdate");
+        // Editor callbacks can have zero delta time; explicitly advance a frame
+        // so the camera applies the aspect change before checking its bounds.
+        typeof(CameraFollow).GetMethod("Tick", BindingFlags.Instance | BindingFlags.NonPublic)
+            .Invoke(follow, new object[] { 1f / 60f });
         Bounds bounds = GameObject.Find("Floor").GetComponent<SpriteRenderer>().bounds;
         Vector3 min = camera.WorldToViewportPoint(bounds.min), max = camera.WorldToViewportPoint(bounds.max);
         Require(min.x >= -.001f && max.x <= 1.001f && min.y >= .16f && max.y <= .88f,
-            "Completion overview overlaps the HUD/footer or crops the maze at aspect " + aspect);
+            "Completion overview overlaps the HUD/footer or crops the maze at aspect " + aspect +
+            "; min=" + min + ", max=" + max);
     }
 
     private static void Require(bool condition, string message)

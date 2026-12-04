@@ -62,6 +62,7 @@ public class TutorialGuide : MonoBehaviour
     {
         var game = GameManager.Instance;
         if (game == null || player == null || box == null) return;
+        if (game.IsPaused) return;
         if (game.IsFinished)
         {
             SetStep(Step.Done);

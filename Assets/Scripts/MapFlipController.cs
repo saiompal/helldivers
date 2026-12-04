@@ -35,6 +35,10 @@ public class MapFlipController : MonoBehaviour
     [SerializeField] private Color warningColor = new Color(1f, 0.35f, 0.3f);
     [SerializeField, Min(0.1f)] private float warningPulseSpeed = 12f;
 
+    [Header("Countdown Sound")]
+    [SerializeField] private AudioClip countdownSound;
+    [SerializeField, Range(0f, 1f)] private float countdownVolume = .42f;
+
     public Phase CurrentPhase { get; private set; } = Phase.Idle;
     public bool IsTurning => CurrentPhase == Phase.Turning;
     public bool IsFlipped { get; private set; }
@@ -90,6 +94,9 @@ public class MapFlipController : MonoBehaviour
     private Color visionColor;
     private float elapsed;
     private float visualTurnProgress;
+    private AudioSource countdownAudio;
+    private bool countdownAudioPaused;
+    private int lastCountdownSecond = int.MaxValue;
 
     private void Awake()
     {
@@ -108,6 +115,17 @@ public class MapFlipController : MonoBehaviour
         {
             visionColor = visionLight.color;
         }
+
+        if (countdownSound != null)
+        {
+            var soundObject = new GameObject("Countdown Audio");
+            soundObject.transform.SetParent(transform, false);
+            countdownAudio = soundObject.AddComponent<AudioSource>();
+            countdownAudio.playOnAwake = false;
+            countdownAudio.loop = false;
+            countdownAudio.spatialBlend = 0f;
+            countdownAudio.dopplerLevel = 0f;
+        }
     }
 
     public void Begin()
@@ -119,6 +137,7 @@ public class MapFlipController : MonoBehaviour
 
         elapsed = 0f;
         visualTurnProgress = 0f;
+        ResetCountdownAudio();
         CurrentPhase = Phase.Counting;
     }
 
@@ -141,12 +160,14 @@ public class MapFlipController : MonoBehaviour
         }
 
         ResetVisionColor();
+        ResetCountdownAudio();
         CurrentPhase = Phase.Idle;
     }
 
     private void Update()
     {
-        if (CurrentPhase == Phase.Idle)
+        if (Time.deltaTime <= 0f || CurrentPhase == Phase.Idle ||
+            (GameManager.Instance != null && GameManager.Instance.IsPaused))
         {
             return;
         }
@@ -175,6 +196,38 @@ public class MapFlipController : MonoBehaviour
                 AnimateTurn();
                 break;
         }
+
+        UpdateCountdownAudio();
+    }
+
+    private void UpdateCountdownAudio()
+    {
+        if (countdownAudio == null ||
+            (CurrentPhase != Phase.Counting && CurrentPhase != Phase.Warning)) return;
+
+        // Use the full cycle, including the warning, so each pulse marks
+        // three, two and one seconds until the actual turn.
+        int second = Mathf.CeilToInt(SecondsUntilFlip);
+        if (second < 1 || second > 3 || second >= lastCountdownSecond) return;
+        lastCountdownSecond = second;
+        float gain = second == 3 ? .82f : second == 2 ? .9f : 1f;
+        countdownAudio.PlayOneShot(countdownSound, countdownVolume * gain);
+    }
+
+    private void ResetCountdownAudio()
+    {
+        lastCountdownSecond = int.MaxValue;
+        if (countdownAudio != null) countdownAudio.Stop();
+        countdownAudioPaused = false;
+    }
+
+    private void LateUpdate()
+    {
+        if (countdownAudio == null) return;
+        bool paused = Time.timeScale == 0f;
+        if (paused == countdownAudioPaused) return;
+        if (paused) countdownAudio.Pause(); else countdownAudio.UnPause();
+        countdownAudioPaused = paused;
     }
 
     private void PulseVisionLight()
@@ -272,6 +325,7 @@ public class MapFlipController : MonoBehaviour
         visualTurnProgress = 0f;
         CurrentPhase = Phase.Counting;
         elapsed = 0f;
+        ResetCountdownAudio();
         Flipped?.Invoke();
     }
 }

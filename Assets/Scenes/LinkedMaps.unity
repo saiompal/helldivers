@@ -234,6 +234,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 21300000, guid: a69ae2b1a5ba163478267df2532cc06c, type: 3}
     - target: {fileID: 2744679555364599714, guid: 26cfae3c5ae4bbf4eb8b1bd8a340a6d8, type: 3}
+      propertyPath: m_SortingOrder
+      value: 12
+      objectReference: {fileID: 0}
+    - target: {fileID: 2744679555364599714, guid: 26cfae3c5ae4bbf4eb8b1bd8a340a6d8, type: 3}
       propertyPath: m_WasSpriteAssigned
       value: 1
       objectReference: {fileID: 0}
@@ -403,6 +407,10 @@ PrefabInstance:
       propertyPath: m_Sprite
       value: 
       objectReference: {fileID: 21300000, guid: a69ae2b1a5ba163478267df2532cc06c, type: 3}
+    - target: {fileID: 2744679555364599714, guid: 26cfae3c5ae4bbf4eb8b1bd8a340a6d8, type: 3}
+      propertyPath: m_SortingOrder
+      value: 12
+      objectReference: {fileID: 0}
     - target: {fileID: 2744679555364599714, guid: 26cfae3c5ae4bbf4eb8b1bd8a340a6d8, type: 3}
       propertyPath: m_WasSpriteAssigned
       value: 1
@@ -1241,8 +1249,8 @@ Transform:
   m_GameObject: {fileID: 283504828}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 12, z: 0}
-  m_LocalScale: {x: 34, y: 43, z: 1}
+  m_LocalPosition: {x: 0, y: 9.564374, z: 0}
+  m_LocalScale: {x: 31.843128, y: 36.22875, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 775092561}
@@ -2891,6 +2899,7 @@ Transform:
   - {fileID: 1694717884}
   - {fileID: 1398551509}
   - {fileID: 806947074}
+  - {fileID: 1960482602}
   m_Father: {fileID: 775092561}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &619394800
@@ -5232,6 +5241,10 @@ MonoBehaviour:
   cameraFollow: {fileID: 519420033}
   chargesText: {fileID: 264574167}
   starsText: {fileID: 878060513}
+  levelCompleteSound: {fileID: 8300000, guid: 2773c911064747ec95eddaf0ee4f5146, type: 3}
+  levelCompleteVolume: 0.65
+  teleportSound: {fileID: 8300000, guid: 55051d498d8d4d17861b012fe91008db, type: 3}
+  teleportVolume: 0.75
 --- !u!4 &1009219350
 Transform:
   m_ObjectHideFlags: 0
@@ -5270,6 +5283,8 @@ MonoBehaviour:
   turnSeconds: 0.6
   warningColor: {r: 1, g: 0.35, b: 0.3, a: 1}
   warningPulseSpeed: 12
+  countdownSound: {fileID: 8300000, guid: 8638a3e66f1f4c5297d7520e38207724, type: 3}
+  countdownVolume: 0.42
 --- !u!1001 &1012991420
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -5388,9 +5403,7 @@ Transform:
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
-  m_Children:
-  - {fileID: 1960482602}
-  - {fileID: 1427073059}
+  m_Children: []
   m_Father: {fileID: 775092561}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1027527610
@@ -6158,6 +6171,8 @@ MonoBehaviour:
   coyoteSeconds: 0.1
   jumpBufferSeconds: 0.12
   minimumGroundNormal: 0.45
+  jumpSound: {fileID: 8300000, guid: 554056c75e6e4d9db0fe1408862ab1a4, type: 3}
+  jumpVolume: 0.45
 --- !u!61 &1177520546
 BoxCollider2D:
   m_ObjectHideFlags: 0
@@ -7033,6 +7048,7 @@ GameObject:
   - component: {fileID: 1427073062}
   - component: {fileID: 1427073061}
   - component: {fileID: 1427073060}
+  - component: {fileID: 1427073063}
   m_Layer: 0
   m_Name: Portal Upper
   m_TagString: Untagged
@@ -7049,12 +7065,12 @@ Transform:
   m_GameObject: {fileID: 1427073058}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -14.3, y: 26.2, z: 0}
+  m_LocalPosition: {x: -14.3, y: 7, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 96929506}
-  m_Father: {fileID: 1014126588}
+  m_Father: {fileID: 1686693876}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1427073060
 MonoBehaviour:
@@ -7164,6 +7180,23 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1427073063
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1427073058}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e9ef55a7108a43dd92d51f6201d836e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::PulsingGlow
+  glowColor: {r: 0.3, g: 0.85, b: 1, a: 1}
+  glowRadius: 1.7
+  minGlow: 0.7
+  maxGlow: 1
+  pulseSpeed: 3
 --- !u!1 &1437733085
 GameObject:
   m_ObjectHideFlags: 0
@@ -8529,6 +8562,7 @@ Transform:
   - {fileID: 553952880}
   - {fileID: 291156699}
   - {fileID: 708979248}
+  - {fileID: 1427073059}
   m_Father: {fileID: 775092561}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1694717883
@@ -9307,11 +9341,11 @@ PrefabInstance:
     m_Modifications:
     - target: {fileID: 578827007704259786, guid: ce30cfa9f598a894cbafc74f382bfbe7, type: 3}
       propertyPath: m_LocalPosition.x
-      value: 0
+      value: -0.02576828
       objectReference: {fileID: 0}
     - target: {fileID: 578827007704259786, guid: ce30cfa9f598a894cbafc74f382bfbe7, type: 3}
       propertyPath: m_LocalPosition.y
-      value: -0.091
+      value: -0.9577707
       objectReference: {fileID: 0}
     - target: {fileID: 578827007704259786, guid: ce30cfa9f598a894cbafc74f382bfbe7, type: 3}
       propertyPath: m_LocalPosition.z
@@ -9323,15 +9357,15 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 578827007704259786, guid: ce30cfa9f598a894cbafc74f382bfbe7, type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 578827007704259786, guid: ce30cfa9f598a894cbafc74f382bfbe7, type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 578827007704259786, guid: ce30cfa9f598a894cbafc74f382bfbe7, type: 3}
       propertyPath: m_LocalRotation.z
-      value: 0
+      value: -0
       objectReference: {fileID: 0}
     - target: {fileID: 578827007704259786, guid: ce30cfa9f598a894cbafc74f382bfbe7, type: 3}
       propertyPath: m_LocalEulerAnglesHint.x
@@ -10251,6 +10285,7 @@ GameObject:
   - component: {fileID: 1960482605}
   - component: {fileID: 1960482604}
   - component: {fileID: 1960482603}
+  - component: {fileID: 1960482606}
   m_Layer: 0
   m_Name: Portal Lower
   m_TagString: Untagged
@@ -10272,7 +10307,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 74380405}
-  m_Father: {fileID: 1014126588}
+  m_Father: {fileID: 590032522}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &1960482603
 MonoBehaviour:
@@ -10382,6 +10417,23 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
+--- !u!114 &1960482606
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1960482601}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4e9ef55a7108a43dd92d51f6201d836e, type: 3}
+  m_Name:
+  m_EditorClassIdentifier: Assembly-CSharp::PulsingGlow
+  glowColor: {r: 0.3, g: 0.85, b: 1, a: 1}
+  glowRadius: 1.7
+  minGlow: 0.7
+  maxGlow: 1
+  pulseSpeed: 3
 --- !u!1 &1985569197
 GameObject:
   m_ObjectHideFlags: 0

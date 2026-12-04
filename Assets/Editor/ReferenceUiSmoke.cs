@@ -18,6 +18,7 @@ public static class ReferenceUiSmoke
     private const string Running = "ReferenceUiSmoke.Running";
     private const string BuildAfterRun = "ReferenceUiSmoke.BuildAfterRun";
     private const string TutorialBuildOnly = "ReferenceUiSmoke.TutorialBuildOnly";
+    private const string CompletionAudioOnly = "ReferenceUiSmoke.CompletionAudioOnly";
     private static int stage;
     private static double started, stageTime;
     private static bool initialized;
@@ -64,6 +65,7 @@ public static class ReferenceUiSmoke
     }
     public static void Run()
     {
+        SessionState.SetBool(CompletionAudioOnly, false);
         Directory.CreateDirectory("UIReview");
         stage = 0;
         initialized = false;
@@ -72,6 +74,11 @@ public static class ReferenceUiSmoke
         SessionState.SetBool(Running, true);
         EditorSceneManager.OpenScene("Assets/Scenes/MainMenu.unity");
         EditorApplication.EnterPlaymode();
+    }
+    public static void RunCompletionAudio()
+    {
+        Run();
+        SessionState.SetBool(CompletionAudioOnly, true);
     }
     private static void OnLog(string condition, string stack, LogType type)
     {
@@ -89,6 +96,14 @@ public static class ReferenceUiSmoke
             var menu = UnityEngine.Object.FindAnyObjectByType<MainMenu>();
             var game = GameManager.Instance;
             if (now - stageTime < .5) return;
+            if (stage == 0 && SessionState.GetBool(CompletionAudioOnly, false))
+            {
+                PlayerProgress.UseTestStorage(true);
+                PlayerProgress.ResetLocalProgress();
+                PlayerProgress.CompleteTutorial();
+                SceneManager.LoadScene("Level0"); stage = 4; stageTime = now;
+                return;
+            }
             switch (stage)
             {
                 case 0:
@@ -134,12 +149,19 @@ public static class ReferenceUiSmoke
                     TrajectoryChecks.SeedRenderFixture(game);
                     for (int i = game.StarsCollected; i < 2; i++) Require(game.TryCollectStar(), "Level star count did not update");
                     game.TryExit(); Require(game.IsFinished && PlayerProgress.IsLevelUnlocked(1), "Completion did not unlock next level");
+                    Require(game.transform.Find("Gameplay Effects Audio").GetComponent<AudioSource>().isPlaying,
+                        "Winning did not play the selected plasma cue before the route reveal.");
                     Require(PlayerProgress.IsLevelCompleted(0), "Completion star was not saved");
                     Next(); stage = 40; break;
                 case 40:
                     if (now - stageTime < 3) return;
                     var trace = game.GetComponent<RunTrajectory>();
                     Require(!trace.IsRecording && trace.RevealComplete, "Winning did not finish the trajectory reveal");
+                    Require(!game.transform.Find("Gameplay Effects Audio").GetComponent<AudioSource>().isPlaying,
+                        "The completion cue should finish without looping.");
+                    game.TryExit();
+                    Require(!game.transform.Find("Gameplay Effects Audio").GetComponent<AudioSource>().isPlaying,
+                        "Re-entering a completed exit replayed the completion cue.");
                     var follow = UnityEngine.Object.FindAnyObjectByType<CameraFollow>();
                     Require(follow.IsOverviewSettled, "Completion zoom did not settle");
                     TrajectoryChecks.VerifyOverview(follow, 16f / 9f);
@@ -154,8 +176,20 @@ public static class ReferenceUiSmoke
                     Require(game.StarsCollected == 0 && game.ChargesRemaining == 2, "Replay did not reset HUD using tutorial + level 1 starting charges");
                     Require(!game.GetComponent<RunTrajectory>().IsVisible, "Replay leaked the previous trajectory");
                     game.FailLevel("Trajectory failure check");
+                    Require(!game.transform.Find("Gameplay Effects Audio").GetComponent<AudioSource>().isPlaying,
+                        "A failed attempt played the completion cue.");
                     Require(!game.GetComponent<RunTrajectory>().IsVisible && !game.GetComponent<RunTrajectory>().IsRecording,
                         "Failed attempts must not reveal a trajectory");
+                    if (SessionState.GetBool(CompletionAudioOnly, false))
+                    {
+                        SessionState.SetBool(Running, false);
+                        PlayerProgress.ResetLocalProgress(); PlayerProgress.UseTestStorage(false);
+                        File.WriteAllText("UIReview/completion-audio-checks.txt",
+                            "PASS: successful exit plays plasma cue before the completed-route drawing; cue finishes without looping; completed exit does not replay it; replay and failure leave no success audio.\nCOMPLETION_AUDIO_CHECKS_SUCCESS\n");
+                        Debug.Log("COMPLETION_AUDIO_CHECKS_SUCCESS");
+                        EditorApplication.Exit(0);
+                        return;
+                    }
                     SceneManager.LoadScene("MainMenu"); Next(); break;
                 case 6:
                     if (menu == null) return;

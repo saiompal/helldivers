@@ -16,6 +16,7 @@ public class PlayerMovement : MonoBehaviour
 
     protected virtual void LateUpdate()
     {
+        UpdateJumpAudioPause();
         if (playerArt == null)
             return;
 
@@ -55,6 +56,12 @@ public class PlayerMovement : MonoBehaviour
     [Tooltip("How upward a contact must face to count as ground.")]
     [SerializeField, Range(0f, 1f)] private float minimumGroundNormal = 0.45f;
 
+    [Header("Sound Effects")]
+    [SerializeField] private AudioClip jumpSound;
+    [SerializeField, Range(0f, 1f)] private float jumpVolume = .45f;
+
+    private AudioSource jumpAudio;
+    private bool jumpAudioPaused;
     private readonly ContactPoint2D[] contacts = new ContactPoint2D[24];
     private Rigidbody2D body;
     private float steer;
@@ -89,6 +96,19 @@ public class PlayerMovement : MonoBehaviour
         normalGravityScale = body.gravityScale;
 
         mobileControls = GetComponent<MobileControls>();
+
+        if (jumpSound != null)
+        {
+            // A separate 2D source keeps jump feedback consistent through
+            // camera zooms without interrupting music or other effects.
+            var soundObject = new GameObject("Jump Audio");
+            soundObject.transform.SetParent(transform, false);
+            jumpAudio = soundObject.AddComponent<AudioSource>();
+            jumpAudio.playOnAwake = false;
+            jumpAudio.loop = false;
+            jumpAudio.spatialBlend = 0f;
+            jumpAudio.dopplerLevel = 0f;
+        }
     }
 
     protected virtual void Update()
@@ -200,6 +220,7 @@ public class PlayerMovement : MonoBehaviour
             jumpRequestedUntil = float.NegativeInfinity;
             groundedUntil = float.NegativeInfinity;
             IsGrounded = false;
+            if (jumpAudio != null) jumpAudio.PlayOneShot(jumpSound, jumpVolume);
             Jumped?.Invoke();
         }
 
@@ -281,6 +302,15 @@ public class PlayerMovement : MonoBehaviour
     {
         steer = 0f;
         jumpRequestedUntil = float.NegativeInfinity;
+    }
+
+    private void UpdateJumpAudioPause()
+    {
+        if (jumpAudio == null) return;
+        bool paused = Time.timeScale == 0f;
+        if (paused == jumpAudioPaused) return;
+        if (paused) jumpAudio.Pause(); else jumpAudio.UnPause();
+        jumpAudioPaused = paused;
     }
 
     protected virtual void OnApplicationFocus(bool hasFocus)
